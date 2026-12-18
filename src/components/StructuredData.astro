@@ -41,57 +41,10 @@ const organization = {
 
 const product = {
   '@context': 'https://schema.org',
-  '@type': 'Product',
-  name: 'icra.company domain name',
-  description:
-    'Premium .company domain for Infection Control Risk Assessment in healthcare compliance. The modern corporate brand for ICRA consulting, training, certification, and technology platforms.',
-  category: 'Domain Name',
-  offers: {
-    '@type': 'Offer',
-    availability: 'https://schema.org/InStock',
-    price: '14997',
-    priceCurrency: 'USD',
-    seller: {
-      '@type': 'Organization',
-      email: ACQUISITION_EMAIL,
-    },
-    url: `mailto:${ACQUISITION_EMAIL}`,
-    shippingDetails: {
-      '@type': 'OfferShippingDetails',
-      shippingRate: {
-        '@type': 'MonetaryAmount',
-        value: '0.00',
-        currency: 'USD',
-      },
-      deliveryTime: {
-        '@type': 'ShippingDeliveryTime',
-        handlingTime: {
-          '@type': 'QuantitativeValue',
-          minValue: 0,
-          maxValue: 1,
-          unitCode: 'DAY',
-        },
-        transitTime: {
-          '@type': 'QuantitativeValue',
-          minValue: 0,
-          maxValue: 0,
-          unitCode: 'DAY',
-        },
-      },
-      shippingDestination: {
-        '@type': 'DefinedRegion',
-        addressCountry: 'US',
-      },
-    },
-    hasMerchantReturnPolicy: {
-      '@type': 'MerchantReturnPolicy',
-      returnPolicyCategory: 'https://schema.org/MerchantReturnFiniteReturnWindow',
-      returnMethod: 'https://schema.org/ReturnByMail',
-      returnFees: 'https://schema.org/FreeReturn',
-      applicableCountry: 'US',
-      merchantReturnDays: 0,
-    },
-  },
+  '@type': 'Thing',
+  name: 'icra.company',
+  url: 'https://icra.company/',
+  description: 'icra.company domain name for sale. Serious offers considered.',
 };
 ---
 
