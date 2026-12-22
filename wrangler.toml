@@ -11,7 +11,3 @@ not_found_handling = "404-page"
 [[routes]]
 pattern = "icra.company"
 zone_name = "icra.company"
-
-[[routes]]
-pattern = "www.icra.company"
-zone_name = "icra.company"

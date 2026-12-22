@@ -3,19 +3,32 @@ import {
   SITE_URL,
   SITE_NAME,
   HERO_IMAGE_URL,
-  ACQUISITION_EMAIL,
 } from '../lib/constants';
 
 const description =
-  'icra.company — The modern .company brand for the leading ICRA organization. Ideal for consulting, training, compliance platforms, certification, and specialized services in healthcare construction infection control.';
+  'icra.company — Domain name for sale. Serious offers considered. A modern .company domain suited for ICRA consulting, training, compliance platforms, certification, and specialized services in healthcare construction infection control.';
+
+const webSite = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: SITE_NAME,
+  url: `${SITE_URL}/`,
+  inLanguage: 'en-US',
+  description,
+};
 
 const webPage = {
   '@context': 'https://schema.org',
   '@type': 'WebPage',
-  name: `${SITE_NAME} — Premium Domain for the ICRA Company | Healthcare Compliance`,
+  name: `${SITE_NAME} — Domain Name for Sale`,
   description,
-  url: SITE_URL,
+  url: `${SITE_URL}/`,
   inLanguage: 'en-US',
+  isPartOf: {
+    '@type': 'WebSite',
+    name: SITE_NAME,
+    url: `${SITE_URL}/`,
+  },
   primaryImageOfPage: {
     '@type': 'ImageObject',
     url: HERO_IMAGE_URL,
@@ -23,31 +36,21 @@ const webPage = {
   },
   about: {
     '@type': 'Thing',
-    name: 'Infection Control Risk Assessment (ICRA) Domain',
+    name: 'icra.company',
     description:
-      'Premium .company domain name asset for ICRA expertise — consulting, training, compliance platforms, and specialized services in healthcare construction.',
+      'icra.company domain name for sale. Serious offers considered. Suitable for Infection Control Risk Assessment (ICRA) consulting, training, compliance platforms, and specialized services.',
   },
 };
 
-const organization = {
-  '@context': 'https://schema.org',
-  '@type': 'Organization',
-  name: SITE_NAME,
-  url: SITE_URL,
-  email: ACQUISITION_EMAIL,
-  logo: HERO_IMAGE_URL,
-  description,
-};
-
-const product = {
+const domainThing = {
   '@context': 'https://schema.org',
   '@type': 'Thing',
-  name: 'icra.company',
-  url: 'https://icra.company/',
+  name: SITE_NAME,
+  url: `${SITE_URL}/`,
   description: 'icra.company domain name for sale. Serious offers considered.',
 };
 ---
 
+<script type="application/ld+json" set:html={JSON.stringify(webSite)} />
 <script type="application/ld+json" set:html={JSON.stringify(webPage)} />
-<script type="application/ld+json" set:html={JSON.stringify(organization)} />
-<script type="application/ld+json" set:html={JSON.stringify(product)} />
+<script type="application/ld+json" set:html={JSON.stringify(domainThing)} />

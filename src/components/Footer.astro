@@ -6,7 +6,6 @@ import {
   acquisitionMailto,
 } from '../lib/constants';
 
-const year = new Date().getFullYear();
 const mailto = acquisitionMailto();
 ---
 
@@ -38,7 +37,7 @@ const mailto = acquisitionMailto();
             Acquire <span class="gradient-text">icra.company</span>
           </h2>
           <p class="text-slate-400 max-w-xl text-sm md:text-base leading-relaxed">
-            A rare, modern .company domain that positions you as the central organization for Infection Control Risk Assessment — consulting, training, compliance platforms, and specialized services. Confidential inquiries welcome — professional escrow transfer and fast closing available.
+            A rare, modern .company domain for Infection Control Risk Assessment — consulting, training, compliance platforms, and specialized services. Serious offers considered. Transfer through an escrow provider chosen by buyer and seller.
           </p>
         </div>
 
@@ -61,7 +60,7 @@ const mailto = acquisitionMailto();
             </svg>
           </a>
           <a
-            href={`mailto:${ACQUISITION_EMAIL}`}
+            href={mailto}
             class="w-full md:w-auto text-center px-8 py-3.5 border border-teal-500/30 rounded-2xl text-sm font-semibold text-teal-300 hover:border-teal-400/50 hover:text-teal-200 transition-colors"
           >
             {ACQUISITION_EMAIL}
@@ -75,17 +74,17 @@ const mailto = acquisitionMailto();
   <div class="max-w-screen-2xl mx-auto px-6 pb-12">
     <p class="text-[11px] leading-relaxed text-slate-500 max-w-4xl border-t border-slate-700 pt-8">
       {DISCLAIMER}
-      <span class="block mt-2 text-slate-600">Information current as of June 2026.</span>
+      <span class="block mt-2 text-slate-500">Serious offers considered.</span>
     </p>
 
     <div
       class="mt-8 pt-6 border-t border-slate-700 text-xs text-slate-500 flex flex-col md:flex-row gap-y-4 items-center justify-between"
     >
       <div>
-        Transactions secured via <span class="font-medium text-slate-400">Escrow.com</span> · Premium domain brokerage
+        Transfer through an escrow provider chosen by buyer and seller.
       </div>
       <div class="text-[10px] text-center md:text-right">
-        &copy; {year} {SITE_NAME} · All rights reserved · Clean Title · Ready for Immediate Transfer
+        &copy; 2026 {SITE_NAME}. All rights reserved.
       </div>
     </div>
   </div>
