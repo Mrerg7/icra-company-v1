@@ -11,8 +11,9 @@ import { SITE_NAME, ACQUISITION_EMAIL } from '../lib/constants';
 
   <!-- Hero Section -->
   <header class="healthcare-gradient text-white">
-    <div class="max-w-screen-2xl mx-auto px-6 md:px-8 pt-12 pb-16 md:pt-20 md:pb-24">
-      <div class="max-w-4xl">
+    <div class="max-w-screen-2xl mx-auto px-6 md:px-8 pt-12 pb-16 md:pt-16 md:pb-20">
+      <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+        <div class="lg:col-span-6">
         <div class="inline-flex items-center gap-x-2 bg-white/10 backdrop-blur-md px-4 py-1.5 rounded-3xl mb-6 border border-white/20">
           <div class="w-2 h-2 bg-emerald-400 rounded-full animate-pulse"></div>
           <span class="text-sm font-medium tracking-wide">EXCLUSIVELY AVAILABLE</span>
@@ -53,6 +54,20 @@ import { SITE_NAME, ACQUISITION_EMAIL } from '../lib/constants';
             <div class="w-6 h-6 bg-white/20 rounded-full border border-white/40"></div>
           </div>
           <span class="text-teal-200 text-sm">The corporate platform brand in healthcare infection control</span>
+        </div>
+        </div>
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden border border-white/15 bg-slate-950/50 shadow-2xl shadow-black/40 max-w-xl lg:ml-auto">
+            <img
+              src="/images/icra-company-hero.webp"
+              alt="Microscopic glass orb representing infection control risk assessment and healthcare compliance for icra.company"
+              width="1024"
+              height="768"
+              fetchpriority="high"
+              decoding="async"
+              class="w-full h-auto block aspect-[4/3] object-cover"
+            />
+          </div>
         </div>
       </div>
     </div>

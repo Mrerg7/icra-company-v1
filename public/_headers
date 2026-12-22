@@ -16,3 +16,6 @@
 # Sitemap content-type
 /sitemap*.xml
   Content-Type: application/xml; charset=utf-8
+
+/images/*
+  Cache-Control: public, max-age=86400
